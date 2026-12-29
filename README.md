@@ -20,6 +20,8 @@ When you change an app's icon with *right-click → Edit Application* in KDE, on
 
 ## Use it
 
+**Download:** [latest release](https://github.com/glime32/vesktop-tray-icon/releases/latest), ready to use.
+
 ```bash
 curl -fsSL https://raw.githubusercontent.com/glime32/vesktop-tray-icon/main/vesktop-tray-icon.py | python3
 ```

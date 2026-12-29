@@ -18,6 +18,8 @@ Quand on change l'icône d'une appli avec *clic droit → Modifier l'application
 
 ## Utilisation
 
+**Télécharger :** [dernière version](https://github.com/glime32/vesktop-tray-icon/releases/latest), prêt à servir.
+
 ```bash
 python3 vesktop-tray-icon.py
 ```
